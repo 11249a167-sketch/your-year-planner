@@ -2,11 +2,11 @@
    The format is described in docs/schema.md. */
 window.PLANNER = {
   demo: true,
-  name: "Maya",
+  name: "Sangii",
   // year: 2027,        // leave out to use the coming year
   theme: "meadow",      // "meadow", "blush" or "summit"
-  word_of_the_year: "steady",
-  intro: "Calm, strong, free.",
+  word_of_the_year: "Growth",
+  intro: "Learning,achieving and becoming better everyday.",
 
   look_back: {
     word: "full",
